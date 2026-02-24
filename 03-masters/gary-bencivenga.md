@@ -142,4 +142,19 @@ His retirement at the top of his game -- rather than fading away -- cemented his
 
 ---
 
+## Career Timeline and Key Milestones
+
+- **Early Career** -- Began at BBDO as a junior copywriter, learning the discipline of tested, results-driven advertising in one of the world's premier agencies
+- **Freelance Career** -- Left agency life to become one of the highest-paid freelance copywriters in the world, commanding fees that only a handful of copywriters have ever matched
+- **Rodale Press** -- Wrote controls for health and wellness publications that ran for years and generated tens of millions in revenue
+- **Boardroom Inc.** -- His most prolific client relationship; wrote dozens of winning promotions for Bottom Line publications under the guidance of Marty Edelston and Brian Kurtz
+- **Phillips Publishing** -- Created winning controls for financial and health newsletters
+- **2005 Farewell Seminar** -- Retired at the peak of his career with the legendary Bencivenga 100 event, sharing his 100 most powerful marketing secrets with a sold-out audience of top marketers
+
+## Brian Kurtz on Bencivenga
+
+Brian Kurtz, who worked with virtually every top copywriter in the direct-response industry during his 34-year career at Boardroom Inc., has written and spoken extensively about Bencivenga's unmatched abilities. In Kurtz's book *Overdeliver* and in numerous interviews, he has called Bencivenga "the best of the best" -- the single most effective copywriter he ever worked with out of hundreds. Kurtz notes that Bencivenga's hit rate was unlike anything he had ever seen, and that his promotions routinely outperformed controls written by other A-list copywriters.
+
+---
+
 *"Sell to the dog that will eat the dog food." -- Gary Bencivenga's foundational principle*
